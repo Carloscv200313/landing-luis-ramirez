@@ -113,10 +113,20 @@ export default function Hero({ language }: HeroProps) {
               {t.primaryCta}
             </a>
             <a
-              href="#biography"
+              href="https://zaberio.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center border border-white/45 bg-black/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition-colors duration-300 hover:bg-black/25"
             >
-              {t.secondaryCta}
+              Zaberio
+            </a>
+            <a
+              href="https://flipiandopapeles.app.clientclub.net/communities/groups/fp-network/home"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center justify-center border border-white/45 bg-black/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition-colors duration-300 hover:bg-black/25"
+            >
+              Comunidad FP Network
             </a>
           </div>
 
