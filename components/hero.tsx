@@ -61,7 +61,7 @@ const translations = {
   es: {
     eyebrow: "Real Estate Investor",
     title: "Luis Ramirez",
-    subtitle: "+150 transacciones cerradas en Real Estate. Estrategias sólidas. Resultados comprobados",
+    subtitle: "+150 tratos en Real Estate. Múltiples estrategias. Una mentalidad clara.",
     description:
       "Construyo oportunidades, sistemas y libertad para mí y para otros. Mi enfoque combina ejecución, disciplina y visión de largo plazo.",
     primaryCta: "Conversemos",
@@ -70,7 +70,7 @@ const translations = {
   en: {
     eyebrow: "Real Estate Investor",
     title: "Luis Ramirez",
-    subtitle: "Over 150 real estate transactions closed. Solid strategies. Proven results.",
+    subtitle: "Over 150 real estate transactions. Multiple strategies. A clear mindset.",
     description:
       "I build opportunities, systems, and freedom for myself and for others. My approach blends execution, discipline, and long-term vision.",
     primaryCta: "Let's talk",
