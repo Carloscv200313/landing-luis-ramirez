@@ -113,7 +113,7 @@ export default function Hero({ language }: HeroProps) {
               {t.primaryCta}
             </a>
             <a
-              href="https://zaberio.com/"
+              href="https://api.leadconnectorhq.com/widget/booking/FpNue1LTMODLbFq9A7ea"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center border border-white/45 bg-black/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition-colors duration-300 hover:bg-black/25"
