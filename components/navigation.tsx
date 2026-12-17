@@ -10,12 +10,14 @@ interface NavigationProps {
 
 const translations = {
   es: {
+    services: "Servicios",
     biography: "Sobre mí",
     concerts: "Diferencial",
     gallery: "Presencia",
     contact: "Contacto",
   },
   en: {
+    services: "Services",
     biography: "About",
     concerts: "Edge",
     gallery: "Presence",
@@ -66,6 +68,9 @@ export default function Navigation({ language, onLanguageChange }: NavigationPro
             </div>
 
             <div className="hidden items-center gap-8 md:flex">
+              <a href="#services" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
+                {t.services}
+              </a>
               <a href="#biography" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
                 {t.biography}
               </a>
@@ -126,6 +131,13 @@ export default function Navigation({ language, onLanguageChange }: NavigationPro
         </button>
 
         <div className="space-y-4">
+          <a
+            href="#services"
+            onClick={closeMenu}
+            className={`block py-2 text-lg ${mobileLinkColor} hover:text-gold transition-colors duration-300`}
+          >
+            {t.services}
+          </a>
           <a
             href="#biography"
             onClick={closeMenu}

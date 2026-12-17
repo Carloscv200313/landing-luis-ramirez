@@ -1,7 +1,8 @@
 "use client"
 
 import type React from "react"
-import { useState } from "react"
+import { useEffect, useState } from "react"
+import { SELECT_INTEREST_EVENT, type ContactInterestKey } from "@/components/services"
 
 interface ContactProps {
   language: "es" | "en"
@@ -50,8 +51,14 @@ const translations = {
       "Quiero escalar mi negocio",
       "Quiero aprender mas sobre real estate",
       "Quiero colaborar contigo",
+      "Google SEO",
+      "Comprar una propiedad",
       "Otro",
     ],
+    serviceInterests: {
+      seo: "Google SEO",
+      buy: "Comprar una propiedad",
+    },
     sideTitle: "Contacto directo",
     sideCopy:
       "Este espacio es para conversaciones serias, alianzas e ideas con potencial real. Si tu mensaje tiene direccion, te responderemos.",
@@ -89,8 +96,14 @@ const translations = {
       "I want to scale my business",
       "I want to learn more about real estate",
       "I want to collaborate with you",
+      "Google SEO",
+      "Buy a property",
       "Other",
     ],
+    serviceInterests: {
+      seo: "Google SEO",
+      buy: "Buy a property",
+    },
     sideTitle: "Direct contact",
     sideCopy:
       "This space is for serious conversations, partnerships, and ideas with real potential. If your message has direction, we will reply.",
@@ -120,6 +133,19 @@ export default function Contact({ language }: ContactProps) {
   const handleChange = (field: keyof ContactFormState, value: string) => {
     setFormData((current) => ({ ...current, [field]: value }))
   }
+
+  useEffect(() => {
+    const handleSelectInterest = (event: Event) => {
+      const key = (event as CustomEvent<ContactInterestKey>).detail
+      const value = t.serviceInterests[key]
+      if (value) {
+        setFormData((current) => ({ ...current, interest: value }))
+      }
+    }
+
+    window.addEventListener(SELECT_INTEREST_EVENT, handleSelectInterest)
+    return () => window.removeEventListener(SELECT_INTEREST_EVENT, handleSelectInterest)
+  }, [t])
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()

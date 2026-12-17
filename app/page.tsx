@@ -3,6 +3,7 @@
 import { useState } from "react"
 import Navigation from "@/components/navigation"
 import Hero from "@/components/hero"
+import Services from "@/components/services"
 import Biography from "@/components/biography"
 import Concerts from "@/components/concerts"
 import Gallery from "@/components/gallery"
@@ -18,6 +19,7 @@ export default function Home() {
     <div className="min-h-screen bg-background">
       <Navigation language={language} onLanguageChange={setLanguage} />
       <Hero language={language} />
+      <Services language={language} />
       <Biography language={language} />
       <Concerts language={language} />
       <Gallery language={language} />
