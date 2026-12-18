@@ -71,13 +71,13 @@ export default function Navigation({ language, onLanguageChange }: NavigationPro
               <a href="#services" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
                 {t.services}
               </a>
-              <a href="#biography" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
+              <a href="#about" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
                 {t.biography}
               </a>
-              <a href="#concerts" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
+              <a href="#edge" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
                 {t.concerts}
               </a>
-              <a href="#gallery" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
+              <a href="#presence" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
                 {t.gallery}
               </a>
               <a href="#contact" className={`text-sm ${navLinkColor} hover:text-gold transition-colors duration-300`}>
@@ -139,21 +139,21 @@ export default function Navigation({ language, onLanguageChange }: NavigationPro
             {t.services}
           </a>
           <a
-            href="#biography"
+            href="#about"
             onClick={closeMenu}
             className={`block py-2 text-lg ${mobileLinkColor} hover:text-gold transition-colors duration-300`}
           >
             {t.biography}
           </a>
           <a
-            href="#concerts"
+            href="#edge"
             onClick={closeMenu}
             className={`block py-2 text-lg ${mobileLinkColor} hover:text-gold transition-colors duration-300`}
           >
             {t.concerts}
           </a>
           <a
-            href="#gallery"
+            href="#presence"
             onClick={closeMenu}
             className={`block py-2 text-lg ${mobileLinkColor} hover:text-gold transition-colors duration-300`}
           >

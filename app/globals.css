@@ -49,6 +49,11 @@
 @theme inline {
   --font-sans: "Lato", "Lato Fallback";
   --font-serif: "Playfair Display", "Playfair Display Fallback";
+  --color-cream: var(--cream);
+  --color-charcoal: var(--charcoal);
+  --color-taupe: var(--taupe);
+  --color-gold: var(--gold);
+  --color-warm-white: var(--warm-white);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);

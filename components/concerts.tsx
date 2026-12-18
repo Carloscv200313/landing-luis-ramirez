@@ -67,7 +67,7 @@ export default function Concerts({ language }: ConcertsProps) {
   const t = translations[language]
 
   return (
-    <section id="concerts" className="bg-background py-24 md:py-36">
+    <section id="edge" className="bg-background py-24 md:py-36">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mb-16 max-w-3xl">
           <h2 className="mb-6 text-charcoal">{t.heading}</h2>

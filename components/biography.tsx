@@ -33,7 +33,7 @@ export default function Biography({ language }: BiographyProps) {
   const t = translations[language]
 
   return (
-    <section id="biography" className="px-4 py-24 sm:px-6 md:py-36 lg:px-8">
+    <section id="about" className="px-4 py-24 sm:px-6 md:py-36 lg:px-8">
       <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[0.9fr_1.4fr] lg:items-start">
         <div className="rounded-sm bg-charcoal px-8 py-10 text-warm-white animate-fade-in-up">
           <small className="uppercase tracking-[0.28em] text-warm-white/60">{t.label}</small>

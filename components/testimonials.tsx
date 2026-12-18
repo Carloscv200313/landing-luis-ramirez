@@ -39,7 +39,7 @@ type CommunityTestimonial = {
 const translations = {
   es: {
     heading: "Testimonios",
-    subheading: "Percepcion, confianza y claridad. Asi describen la experiencia de conectar con Luis.",
+    subheading: "Percepción, confianza y claridad. Así describen la experiencia de conectar con Luis.",
     cta: "Compartir mi testimonio",
   },
   en: {
@@ -58,19 +58,19 @@ const testimonials: StaticTestimonial[] = [
     },
     avatar: "https://randomuser.me/api/portraits/women/68.jpg",
     quote: {
-      es: "Luis explica con claridad, aterriza las ideas y te hace sentir que el siguiente paso si es posible.",
+      es: "Luis explica con claridad, aterriza las ideas y te hace sentir que el siguiente paso sí es posible.",
       en: "Luis explains things clearly, makes the strategy practical, and gives you confidence that the next step is actually possible.",
     },
   },
   {
     name: "Daniel Rivas",
     role: {
-      es: "Dueno de negocio",
+      es: "Dueño de negocio",
       en: "Business owner",
     },
     avatar: "https://randomuser.me/api/portraits/men/41.jpg",
     quote: {
-      es: "Lo que mas me gusto fue su enfoque. No vende humo: habla de sistemas, ejecucion y decisiones reales.",
+      es: "Lo que más me gustó fue su enfoque. No vende humo: habla de sistemas, ejecución y decisiones reales.",
       en: "What stood out most was his focus. He does not sell hype. He talks about systems, execution, and real decisions.",
     },
   },
@@ -82,7 +82,7 @@ const testimonials: StaticTestimonial[] = [
     },
     avatar: "https://randomuser.me/api/portraits/women/32.jpg",
     quote: {
-      es: "Tiene presencia, criterio y una manera muy directa de ayudarte a ver donde esta la oportunidad.",
+      es: "Tiene presencia, criterio y una manera muy directa de ayudarte a ver dónde está la oportunidad.",
       en: "He has presence, judgment, and a very direct way of helping you see where the opportunity really is.",
     },
   },

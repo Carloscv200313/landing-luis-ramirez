@@ -61,24 +61,22 @@ const translations = {
     followMe: "Conecta",
     descriptor: "Real Estate Investor",
     quickLinks: "Navegación",
+    services: "Servicios",
     biography: "Sobre mí",
     concerts: "Diferencial",
     gallery: "Presencia",
     contact: "Contacto",
-    privacy: "Privacidad",
-    terms: "Términos",
   },
   en: {
     copyright: "All rights reserved.",
     followMe: "Connect",
     descriptor: "Real Estate Investor",
     quickLinks: "Quick Links",
+    services: "Services",
     biography: "About",
     concerts: "Edge",
     gallery: "Presence",
     contact: "Contact",
-    privacy: "Privacy",
-    terms: "Terms",
   },
 }
 
@@ -98,17 +96,22 @@ export default function Footer({ language }: FooterProps) {
             <h3 className="mb-4 text-warm-white">{t.quickLinks}</h3>
             <ul className="space-y-2 text-sm text-warm-white/70">
               <li>
-                <a href="#biography" className="transition-colors hover:text-gold">
+                <a href="#services" className="transition-colors hover:text-gold">
+                  {t.services}
+                </a>
+              </li>
+              <li>
+                <a href="#about" className="transition-colors hover:text-gold">
                   {t.biography}
                 </a>
               </li>
               <li>
-                <a href="#concerts" className="transition-colors hover:text-gold">
+                <a href="#edge" className="transition-colors hover:text-gold">
                   {t.concerts}
                 </a>
               </li>
               <li>
-                <a href="#gallery" className="transition-colors hover:text-gold">
+                <a href="#presence" className="transition-colors hover:text-gold">
                   {t.gallery}
                 </a>
               </li>
@@ -141,14 +144,6 @@ export default function Footer({ language }: FooterProps) {
 
         <div className="flex flex-col items-center justify-between border-t border-warm-white/20 pt-8 text-sm text-warm-white/70 md:flex-row">
           <small>&copy; 2026 Luis Ramirez. {t.copyright}</small>
-          <div className="mt-4 flex gap-6 md:mt-0">
-            <a href="#" className="transition-colors hover:text-warm-white">
-              {t.privacy}
-            </a>
-            <a href="#" className="transition-colors hover:text-warm-white">
-              {t.terms}
-            </a>
-          </div>
         </div>
       </div>
     </footer>

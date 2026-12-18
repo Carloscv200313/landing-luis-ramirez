@@ -16,12 +16,12 @@ type CommunityBoardItem = {
 
 const translations = {
   es: {
-    heading: "Inspiracion",
+    heading: "Inspiración",
     subheading:
-      "Una mezcla de comunidad, oportunidades y resultados. Aqui ves como las conexiones correctas llevan a negocios reales.",
+      "Una mezcla de comunidad, oportunidades y resultados. Aquí ves cómo las conexiones correctas llevan a negocios reales.",
     cta: "Subir una imagen",
     emptyTitle: "Comparte tu momento",
-    emptyCopy: "Esta galeria se construye con la comunidad. Sube tu foto y, una vez aprobada, podra formar parte de este espacio.",
+    emptyCopy: "Esta galería se construye con la comunidad. Sube tu foto y, una vez aprobada, podrá formar parte de este espacio.",
   },
   en: {
     heading: "Inspiration",

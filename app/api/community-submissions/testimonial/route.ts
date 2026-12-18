@@ -31,7 +31,7 @@ export async function POST(request: Request) {
     if (error instanceof z.ZodError) {
       return NextResponse.json(
         {
-          error: "Completa tu nombre, tu rol y un testimonio mas claro antes de enviarlo.",
+          error: "Completa tu nombre, tu rol y un testimonio más claro antes de enviarlo.",
         },
         { status: 400 },
       )
