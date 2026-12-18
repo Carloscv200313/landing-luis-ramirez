@@ -22,7 +22,18 @@ type ServiceItem = {
   buttons: ServiceButton[]
 }
 
-const translations: Record<"es" | "en", { eyebrow: string; heading: string; subheading: string; items: ServiceItem[] }> = {
+type CommunityBlock = {
+  title: string
+  description: string
+  button: string
+}
+
+const COMMUNITY_URL = "https://flipiandopapeles.app.clientclub.net/communities/groups/fp-network/home"
+
+const translations: Record<
+  "es" | "en",
+  { eyebrow: string; heading: string; subheading: string; items: ServiceItem[]; community: CommunityBlock }
+> = {
   es: {
     eyebrow: "Servicios",
     heading: "Cómo puedo ayudarte",
@@ -56,6 +67,11 @@ const translations: Record<"es" | "en", { eyebrow: string; heading: string; subh
         ],
       },
     ],
+    community: {
+      title: "Comunidad FP Network",
+      description: "Únete a la comunidad para aprender, conectar con otros inversionistas y encontrar oportunidades reales.",
+      button: "Unirme a la comunidad",
+    },
   },
   en: {
     eyebrow: "Services",
@@ -90,6 +106,11 @@ const translations: Record<"es" | "en", { eyebrow: string; heading: string; subh
         ],
       },
     ],
+    community: {
+      title: "FP Network Community",
+      description: "Join the community to learn, connect with other investors, and find real opportunities.",
+      button: "Join the community",
+    },
   },
 }
 
@@ -137,6 +158,21 @@ export default function Services({ language }: ServicesProps) {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-6 flex flex-col gap-6 border border-taupe/20 bg-[#1a1815] p-7 md:flex-row md:items-center md:justify-between md:p-10">
+          <div className="max-w-2xl">
+            <h3 className="mb-3 text-[#faf8f5]">{t.community.title}</h3>
+            <p className="leading-relaxed text-[#faf8f5]/75">{t.community.description}</p>
+          </div>
+          <a
+            href={COMMUNITY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-12 shrink-0 items-center justify-center border border-[#c9a961] bg-[#c9a961] px-6 py-3 text-center text-sm font-semibold text-[#1a1815] transition-colors duration-300 hover:bg-[#d4b671]"
+          >
+            {t.community.button}
+          </a>
         </div>
       </div>
     </section>
