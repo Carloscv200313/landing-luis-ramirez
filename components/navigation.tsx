@@ -64,7 +64,7 @@ export default function Navigation({ language, onLanguageChange }: NavigationPro
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between">
             <div className={`${logoColor} font-serif text-2xl font-normal tracking-wide transition-colors duration-300`}>
-              " "
+              
             </div>
 
             <div className="hidden items-center gap-8 md:flex">
