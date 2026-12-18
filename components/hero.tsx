@@ -66,6 +66,7 @@ const translations = {
       "Construyo oportunidades, sistemas y libertad para mí y para otros. Mi enfoque combina ejecución, disciplina y visión de largo plazo.",
     primaryCta: "Conversemos",
     secondaryCta: "Conoce mi enfoque",
+    scrollLabel: "Descubre más",
   },
   en: {
     eyebrow: "Real Estate Investor",
@@ -75,6 +76,7 @@ const translations = {
       "I build opportunities, systems, and freedom for myself and for others. My approach blends execution, discipline, and long-term vision.",
     primaryCta: "Let's talk",
     secondaryCta: "See my approach",
+    scrollLabel: "Explore",
   },
 }
 
@@ -130,6 +132,17 @@ export default function Hero({ language }: HeroProps) {
           </div>
         </div>
       </div>
+
+      <a
+        href="#services"
+        aria-label={t.scrollLabel}
+        className="absolute bottom-6 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-2 rounded-full bg-black/35 px-5 py-3 text-white backdrop-blur-sm transition-colors duration-300 hover:text-gold md:flex"
+      >
+        <span className="text-[11px] uppercase tracking-[0.3em]">{t.scrollLabel}</span>
+        <svg className="h-5 w-5 animate-scroll-hint" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </a>
     </section>
   )
 }

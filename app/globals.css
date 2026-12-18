@@ -121,6 +121,39 @@
   }
 }
 
+/* Smooth scrolling for menu and button links; the offset keeps headings clear of the fixed nav */
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 4rem;
+}
+
+@keyframes scrollHint {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+.animate-scroll-hint {
+  animation: scrollHint 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-scroll-hint {
+    animation: none;
+  }
+}
+
 /* Custom utility classes */
 .line-accent {
   @apply h-0.5 w-12 bg-accent;

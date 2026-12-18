@@ -178,7 +178,7 @@ export default function Contact({ language }: ContactProps) {
 
   return (
     <>
-      <section id="contact" className="bg-background py-24 md:py-36">
+      <section id="contact" className="bg-background pt-8 pb-20 md:pt-10 md:pb-28">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 animate-fade-in-up">
             <p className="mb-4 text-xs font-medium uppercase tracking-[0.28em] text-charcoal/55">{t.eyebrow}</p>

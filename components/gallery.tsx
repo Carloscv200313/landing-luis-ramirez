@@ -79,7 +79,7 @@ export default function Gallery({ language }: GalleryProps) {
   }
 
   return (
-    <section id="presence" className="bg-warm-white py-24 md:py-36">
+    <section id="presence" className="bg-warm-white py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12">
           <h2 className="mb-4 text-charcoal">{t.heading}</h2>

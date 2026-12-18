@@ -163,7 +163,7 @@ export default function Testimonials({ language }: TestimonialsProps) {
   ]
 
   return (
-    <section className="bg-[#f7f3ee] py-24 md:py-36">
+    <section className="bg-[#f7f3ee] py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">

@@ -123,7 +123,7 @@ export default function Services({ language }: ServicesProps) {
   }
 
   return (
-    <section id="services" className="bg-warm-white py-24 md:py-36">
+    <section id="services" className="bg-warm-white py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mb-14 max-w-3xl">
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.28em] text-charcoal/55">{t.eyebrow}</p>
